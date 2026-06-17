@@ -1,0 +1,64 @@
+﻿@model WebApplication1.Models.Subscriber
+
+@{
+    ViewBag.Title = "Delete";
+}
+
+<h2>Delete</h2>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>Subscriber</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Packages.Package_Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Packages.Package_Name)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Subsciber_Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Subsciber_Name)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Subscriber_Email)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Subscriber_Email)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MonthsSubscribed)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MonthsSubscribed)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.SubscriptionFee)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SubscriptionFee)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-default" /> |
+            @Html.ActionLink("Back to List", "Index")
+        </div>
+    }
+</div>
